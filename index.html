@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CADME — AI Agents, GIS and Quantum</title>
+    <meta
+      name="description"
+      content="CADME builds AI agents, GIS services, and quantum solutions for enterprises that need to see their world and act on it."
+    />
+    <meta name="theme-color" content="#07131f" />
+    <meta property="og:title" content="CADME — AI Agents, GIS and Quantum" />
+    <meta
+      property="og:description"
+      content="Enterprise AI agents, GIS services, and quantum solutions, designed as one system."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Outfit:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js"
+        }
+      }
+    </script>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="nav">
+      <a class="logo" href="#top" aria-label="CADME home">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="10" fill="none" stroke="#5eead4" stroke-width="1.4" />
+          <ellipse cx="16" cy="16" rx="10" ry="4" fill="none" stroke="#e0b15c" stroke-width="1.2" />
+          <circle cx="24" cy="13" r="1.8" fill="#e0b15c" />
+        </svg>
+        CADME
+      </a>
+      <nav class="nav-panel" id="site-nav" aria-label="Primary">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#gis">GIS</a>
+        <a href="#agents">Agents</a>
+        <a href="#quantum">Quantum</a>
+        <a href="#industries">Industries</a>
+      </nav>
+      <a class="btn btn-gold nav-cta" href="#contact">Start a brief</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Open menu</span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <main id="content">
+      <noscript>
+        <p class="noscript">CADME can be read without scripts. The 3D views need JavaScript.</p>
+      </noscript>
+
+      <section class="hero" id="top">
+        <div class="aurora" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Enterprise AI · GIS · Quantum</p>
+            <h1>
+              <span>Spatial clarity.</span>
+              <span>Agentic action.</span>
+              <span class="accent">Quantum reach.</span>
+            </h1>
+            <p class="lede">
+              CADME helps enterprises see their world, act through AI agents, and solve the
+              optimizations that stall classical software. GIS, agentic systems, and quantum
+              methods, designed to work as one.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="#capabilities">Explore capabilities</a>
+              <a class="btn btn-ghost" href="#contact">Talk with CADME</a>
+            </div>
+            <ul class="pills">
+              <li class="pill">Live geographic layers</li>
+              <li class="pill">AI agents with approval</li>
+              <li class="pill">Quantum-ready optimization</li>
+            </ul>
+          </div>
+          <div class="hero-stage">
+            <canvas id="hero-canvas" aria-label="Interactive globe with latitude and longitude lines, linked cities, orbiting agents, and quantum rings. Drag to rotate.">
+              An interactive globe of CADME's GIS, agent, and quantum system.
+            </canvas>
+            <p class="drag-hint">Drag the globe. Rings mark agent and quantum orbits.</p>
+            <p class="webgl-fallback" hidden>The interactive globe needs WebGL. The rest of the site is ready.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <p class="marquee-group">
+            <span>AI agents</span><span class="sep">·</span>
+            <span>GIS services</span><span class="sep">·</span>
+            <span>Quantum optimization</span><span class="sep">·</span>
+            <span>Location intelligence</span><span class="sep">·</span>
+            <span>Field operations</span><span class="sep">·</span>
+            <span>Territory design</span><span class="sep">·</span>
+            <span>Fleet routing</span><span class="sep">·</span>
+            <span>Network siting</span><span class="sep">·</span>
+            <span>Asset mapping</span><span class="sep">·</span>
+            <span>Human approval</span><span class="sep">·</span>
+            <span>Cryptography readiness</span><span class="sep">·</span>
+            <span>Spatial analytics</span><span class="sep">·</span>
+          </p>
+          <p class="marquee-group">
+            <span>AI agents</span><span class="sep">·</span>
+            <span>GIS services</span><span class="sep">·</span>
+            <span>Quantum optimization</span><span class="sep">·</span>
+            <span>Location intelligence</span><span class="sep">·</span>
+            <span>Field operations</span><span class="sep">·</span>
+            <span>Territory design</span><span class="sep">·</span>
+            <span>Fleet routing</span><span class="sep">·</span>
+            <span>Network siting</span><span class="sep">·</span>
+            <span>Asset mapping</span><span class="sep">·</span>
+            <span>Human approval</span><span class="sep">·</span>
+            <span>Cryptography readiness</span><span class="sep">·</span>
+            <span>Spatial analytics</span><span class="sep">·</span>
+          </p>
+        </div>
+      </div>
+
+      <section class="section section-cream" id="capabilities">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">Capabilities</p>
+            <h2>Maps, agents, and the hardest optimizations.</h2>
+            <p class="muted">
+              CADME is an enterprise practice for AI agents, GIS, and quantum solutions. Each can
+              stand alone. Together they give a company a picture of its world, a workforce of
+              software agents, and a way through problems that outgrow ordinary software.
+            </p>
+          </div>
+          <div class="cards-3">
+            <article class="card card-agents stack reveal" style="--d: 40ms">
+              <p class="label">01 · Act</p>
+              <h3>AI agents</h3>
+              <p>
+                Supervised agents that research, coordinate, and move work across the systems you
+                already run, with a person accountable for the decision.
+              </p>
+              <ul class="ticks">
+                <li>Multi-agent workflows for operations, service, and research</li>
+                <li>Briefings assembled from your data and the live map</li>
+                <li>Actions proposed, approved, then written back to source systems</li>
+                <li>An audit trail for every step an agent takes</li>
+              </ul>
+            </article>
+            <article class="card card-gis stack reveal" style="--d: 100ms">
+              <p class="label">02 · See</p>
+              <h3>GIS services</h3>
+              <p>
+                The geographic system of record: where assets, people, demand, and risk actually
+                are. Maps your teams can run the business on, and that agents can read.
+              </p>
+              <ul class="ticks gold">
+                <li>Operational mapping and location intelligence</li>
+                <li>Asset, network, and territory models</li>
+                <li>Terrain, catchment, and site context in three dimensions</li>
+                <li>Live layers for planners, crews, and agents</li>
+              </ul>
+            </article>
+            <article class="card card-quantum stack reveal" style="--d: 160ms">
+              <p class="label">03 · Solve</p>
+              <h3>Quantum solutions</h3>
+              <p>
+                A practical path into quantum for search spaces that explode: routing, siting,
+                scheduling, allocation, and data that must stay safe as computing changes.
+              </p>
+              <ul class="ticks indigo">
+                <li>Optimization framed with your operators and geographers</li>
+                <li>Hybrid solvers that stay inside the current estate</li>
+                <li>Simulation for networks, portfolios, and risk</li>
+                <li>Cryptography readiness without a rip-and-replace</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="system">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">One system</p>
+            <h2>From place, to action, to the hard search.</h2>
+            <p class="muted">
+              GIS shows the landscape. Agents do the work that follows. Quantum methods take the
+              combinations no team can inspect by hand. The result returns to the map.
+            </p>
+          </div>
+          <div class="flow reveal">
+            <article class="flow-card stack">
+              <p class="label">01 · See</p>
+              <h3>GIS</h3>
+              <p>A living map of assets, people, demand, and risk. The picture your people and your agents share.</p>
+            </article>
+            <svg class="flow-arrow" viewBox="0 0 48 16" aria-hidden="true">
+              <path d="M0 8h40M34 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.4" />
+            </svg>
+            <article class="flow-card stack">
+              <p class="label">02 · Act</p>
+              <h3>AI agents</h3>
+              <p>Agents watch layers, prepare the brief, and propose the next action. A person approves what matters.</p>
+            </article>
+            <svg class="flow-arrow" viewBox="0 0 48 16" aria-hidden="true">
+              <path d="M0 8h40M34 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.4" />
+            </svg>
+            <article class="flow-card stack">
+              <p class="label">03 · Solve</p>
+              <h3>Quantum</h3>
+              <p>When the options multiply past a classical search, quantum-ready optimization takes the hard problem.</p>
+            </article>
+          </div>
+          <p class="flow-note reveal">The answer lands back on the map, where operators can see what changed.</p>
+        </div>
+      </section>
+
+      <section class="section section-gis" id="gis">
+        <div class="wrap split">
+          <div class="reveal">
+            <p class="kicker">GIS services</p>
+            <h2>The operating picture, in three dimensions.</h2>
+            <p class="muted">
+              CADME builds the spatial layer enterprises actually run on: assets, networks,
+              territories, catchments, and the live conditions around them. Agents do not guess
+              where the work is. They read it.
+            </p>
+            <ul class="ticks gold">
+              <li>A system of record for where work, assets, and risk sit</li>
+              <li>Territory, corridor, and site selection your planners can defend</li>
+              <li>Live layers — weather, demand, traffic, outages — composed for the people who need them</li>
+              <li>Three-dimensional terrain context for siting and field planning</li>
+            </ul>
+            <p class="muted">
+              The model beside this text is an illustrative terrain view, the kind of spatial
+              context CADME brings into a planning room. It is not a client dataset.
+            </p>
+          </div>
+          <div class="terrain-frame reveal" style="--d: 80ms">
+            <canvas id="terrain-canvas" aria-label="Three-dimensional terrain with ridges, valleys, and site markers.">
+              A three-dimensional terrain view.
+            </canvas>
+            <div class="terrain-caption">
+              <strong>3D terrain view</strong>
+              <span>Ridges, valleys, and candidate sites</span>
+            </div>
+            <p class="webgl-fallback" hidden>The terrain view needs WebGL.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cream" id="agents">
+        <div class="wrap split">
+          <div class="console reveal" aria-hidden="true">
+            <div class="console-top">
+              <span class="pulse"></span>
+              <span>Field agent · North corridor</span>
+              <span class="status">Awaiting approval</span>
+            </div>
+            <svg class="console-map" viewBox="0 0 360 200">
+              <rect width="360" height="200" fill="#0c1826" />
+              <path d="M8 40 C 70 90, 140 20, 210 70 S 300 150, 352 90" fill="none" stroke="#16384a" stroke-width="16" />
+              <path d="M20 160 C 90 120, 150 170, 230 130 S 310 80, 350 120" fill="none" stroke="#16384a" stroke-width="12" />
+              <path d="M-10 150 C 80 130, 130 70, 200 86 S 300 30, 370 58" fill="none" stroke="#e0b15c" stroke-width="7" opacity="0.45" />
+              <polygon points="118,36 176,48 170,86 112,74" fill="rgba(94,234,212,0.18)" stroke="#5eead4" />
+              <circle cx="78" cy="78" r="5" fill="#b7b4ff" />
+              <circle cx="144" cy="58" r="14" fill="none" stroke="#5eead4" />
+              <circle cx="144" cy="58" r="5" fill="#5eead4" />
+              <circle cx="248" cy="124" r="5" fill="#f2d7a4" />
+              <text x="112" y="108" fill="#e7fff8" font-size="12" font-family="Outfit, sans-serif">Crew B</text>
+              <text x="186" y="32" fill="#d7efe8" font-size="11" font-family="Outfit, sans-serif">Outage</text>
+            </svg>
+            <ul>
+              <li><b>Watched</b><span>Outage polygon expanded along the river ward.</span></li>
+              <li><b>Found</b><span>Three crews are inside a twenty-minute drive.</span></li>
+              <li><b>Proposes</b><span>Dispatch crew B. Hold crew A in reserve.</span></li>
+            </ul>
+          </div>
+          <div class="reveal" style="--d: 80ms">
+            <p class="kicker">AI agents</p>
+            <h2>Agents that know where the work is.</h2>
+            <p class="muted">
+              An agent without geography is a chatbot with permissions. CADME agents are stationed
+              on the map and on the workflow, and they stop at the approval line you set.
+            </p>
+            <ul class="ticks">
+              <li>Watch a layer, a queue, or a territory and open a brief when it changes</li>
+              <li>Prepare the next action from systems you already trust</li>
+              <li>Wait for a person before anything material is written back</li>
+              <li>Keep the trace: what the agent saw, what it proposed, who agreed</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-quantum" id="quantum">
+        <div class="wrap split">
+          <div class="reveal">
+            <p class="kicker">Quantum solutions</p>
+            <h2>For problems that explode in combination.</h2>
+            <p class="muted">
+              Routing a fleet across a real map, choosing sites, or balancing a schedule can
+              outgrow classical search. CADME frames those problems with the people who own them,
+              then runs hybrid methods that include quantum where it changes the answer.
+            </p>
+            <div class="problem-grid">
+              <article class="problem">
+                <h3>Routing and territory</h3>
+                <p>Fleet paths, crew balance, and catchments whose combinations multiply overnight.</p>
+              </article>
+              <article class="problem">
+                <h3>Siting and networks</h3>
+                <p>Where to place facilities, links, or upgrades across a geographic constraint set.</p>
+              </article>
+              <article class="problem">
+                <h3>Schedules and allocation</h3>
+                <p>Shifts, portfolios, and scarce resources when every choice crowds the next one.</p>
+              </article>
+              <article class="problem">
+                <h3>Cryptography readiness</h3>
+                <p>A path to protect long-lived data as computing power changes, without a sudden rebuild.</p>
+              </article>
+            </div>
+          </div>
+          <div class="orbit-stage reveal" style="--d: 80ms" aria-hidden="true">
+            <div class="orbit-scene">
+              <div class="ring ring-a"><i class="bead"></i></div>
+              <div class="ring ring-b"><i class="bead"></i></div>
+              <div class="ring ring-c"><i class="bead"></i></div>
+              <div class="core"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-sand" id="engage">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">How a project starts</p>
+            <h2>Begin with one landscape.</h2>
+            <p class="muted">
+              No theatre engagement. A map, a workflow, a decision that arrives late, and a measure
+              you agree before the pilot starts.
+            </p>
+          </div>
+          <div class="steps">
+            <article class="step stack reveal">
+              <p class="num">01</p>
+              <h3>Landscape session</h3>
+              <p class="muted">
+                Sit with the map you already have. Name the workflow that drags and the decision that shows up late.
+              </p>
+            </article>
+            <article class="step stack reveal" style="--d: 70ms">
+              <p class="num">02</p>
+              <h3>Focused pilot</h3>
+              <p class="muted">
+                One geography. One agent. One optimization. A result your operators can recognize on the ground.
+              </p>
+            </article>
+            <article class="step stack reveal" style="--d: 140ms">
+              <p class="num">03</p>
+              <h3>Scale with governance</h3>
+              <p class="muted">
+                Connect the systems of record, keep a human on material decisions, and bring quantum in where it earns the place.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-industries" id="industries">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">Industries</p>
+            <h2>Built for operations that happen somewhere.</h2>
+            <p class="muted">
+              The same loop — map, agent, hard search — shows up wherever work is physical, timed, and full of tradeoffs.
+            </p>
+          </div>
+          <div class="industry-grid">
+            <article class="industry stack reveal">
+              <p class="label">Logistics</p>
+              <h3>Routes, yards, and the day's moves</h3>
+              <p>Agents propose dispatch. Quantum methods search the route space. GIS keeps every choice on the map.</p>
+            </article>
+            <article class="industry stack reveal" style="--d: 40ms">
+              <p class="label">Energy and utilities</p>
+              <h3>Networks, outages, and field crews</h3>
+              <p>See the grid geographically, dispatch with agents, and test switching or siting options too numerous to inspect by hand.</p>
+            </article>
+            <article class="industry stack reveal" style="--d: 80ms">
+              <p class="label">Financial services</p>
+              <h3>Risk that has a location</h3>
+              <p>Agents prepare the brief. Optimization covers allocation and scheduling. Maps show exposure, not only a spreadsheet.</p>
+            </article>
+            <article class="industry stack reveal" style="--d: 40ms">
+              <p class="label">Cities and infrastructure</p>
+              <h3>Assets, streets, and projects</h3>
+              <p>One operating picture for permits, crews, and capital work, with terrain and catchment context when a site moves.</p>
+            </article>
+            <article class="industry stack reveal" style="--d: 80ms">
+              <p class="label">Telecom</p>
+              <h3>Coverage, sites, and demand</h3>
+              <p>Choose where to build, what to maintain, and which combinations of upgrades are worth the cost.</p>
+            </article>
+            <article class="industry stack reveal" style="--d: 120ms">
+              <p class="label">Natural resources</p>
+              <h3>Corridors and field operations</h3>
+              <p>A shared map for planners and crews, agents watching layers for change, and optimization for haul and inspection patterns.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cream" id="contact">
+        <div class="wrap contact-grid">
+          <div class="reveal">
+            <p class="kicker">Contact</p>
+            <h2>Tell us the landscape you operate in.</h2>
+            <p class="muted">
+              A short brief is enough. Name the geography, the workflow, and the decision you want
+              to improve. CADME will meet you there — with GIS, agents, quantum, or all three.
+            </p>
+          </div>
+          <div class="form-card reveal" style="--d: 80ms">
+            <form id="brief-form" class="form-grid" novalidate>
+              <div class="form-row">
+                <label>
+                  <span>Name</span>
+                  <input name="name" autocomplete="name" placeholder="Your name" />
+                  <small class="error" data-error-for="name"></small>
+                </label>
+                <label>
+                  <span>Work email</span>
+                  <input name="email" type="email" autocomplete="email" placeholder="name@company.com" />
+                  <small class="error" data-error-for="email"></small>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span>Organization</span>
+                  <input name="organization" autocomplete="organization" placeholder="Company" />
+                  <small class="error" data-error-for="organization"></small>
+                </label>
+                <label>
+                  <span class="field-label">Interest</span>
+                  <select name="interest">
+                    <option value="">Select a capability</option>
+                    <option>AI agents</option>
+                    <option>GIS services</option>
+                    <option>Quantum solutions</option>
+                    <option>The combined system</option>
+                    <option>Not sure yet</option>
+                  </select>
+                  <small class="error" data-error-for="interest"></small>
+                </label>
+              </div>
+              <label>
+                <span>The decision you want to improve</span>
+                <textarea name="message" placeholder="The geography, the workflow, and what a good outcome looks like."></textarea>
+              </label>
+              <button class="btn btn-gold" type="submit">Prepare the brief</button>
+              <p class="fine">Your brief stays on this page so you can read it back.</p>
+            </form>
+            <div class="thanks stack" id="brief-thanks" hidden>
+              <h3 tabindex="-1">Thank you, <span data-thanks-name></span>.</h3>
+              <p class="muted">Your brief is held here so you can read it back. Nothing has been sent yet.</p>
+              <dl>
+                <div>
+                  <dt>Interest</dt>
+                  <dd data-thanks-interest></dd>
+                </div>
+                <div>
+                  <dt>Organization</dt>
+                  <dd data-thanks-org></dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd data-thanks-email></dd>
+                </div>
+                <div>
+                  <dt>Note</dt>
+                  <dd data-thanks-message></dd>
+                </div>
+              </dl>
+              <button class="btn btn-gold" id="brief-reset" type="button">Write another brief</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="stack">
+            <a class="logo" href="#top">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="16" r="10" fill="none" stroke="#5eead4" stroke-width="1.4" />
+                <ellipse cx="16" cy="16" rx="10" ry="4" fill="none" stroke="#e0b15c" stroke-width="1.2" />
+                <circle cx="24" cy="13" r="1.8" fill="#e0b15c" />
+              </svg>
+              CADME
+            </a>
+            <p>AI agents, GIS services, and quantum solutions for enterprises.</p>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="#capabilities">Capabilities</a>
+            <a href="#gis">GIS</a>
+            <a href="#agents">Agents</a>
+            <a href="#quantum">Quantum</a>
+            <a href="#industries">Industries</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 CADME</p>
+          <p>See the landscape. Act with agents. Solve what classical software cannot.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
