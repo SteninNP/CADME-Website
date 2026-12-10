@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = "";
+const CONTACT_EMAIL = "raghu@cadme.in,neethu@cadme.in";
 
 export function initSite() {
   const toggle = document.querySelector(".nav-toggle");

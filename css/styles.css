@@ -990,6 +990,23 @@ section[id] {
   font-size: 0.8rem;
 }
 
+.contact-mail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 18px 0 0;
+}
+
+.contact-mail a {
+  color: var(--teal);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.footer .contact-mail a {
+  color: var(--gold-soft);
+}
+
 .fine {
   color: #5c6e82;
   font-size: 0.88rem;
